@@ -1,0 +1,44 @@
+$Id: TODO,v 1.17 2003/09/19 13:17:49 andete Exp $
+
+PSG Channel
+	- ...
+
+SCC Channel
+	- dump/add more samples
+	- SCCInstance.cc takes ages to compile with -O>0
+		see also http://gcc.gnu.org/bugzilla/show_bug.cgi?id=9805
+	- find a good way to allow creating custom samples, 32 control
+	  ports is not nice
+
+MUSIC Channel
+	- fix freq -> F-num conversion as it breaks for the low tones somehow
+	- volume is fixed, but is now very low...
+
+MUSICDrum
+	- volume is fixed, but is very low
+	- freq and amp parameters are not used yet
+
+SID
+	- fix freq -> F-num conversion as it breaks for the low tones somehow
+	- fix AMP
+	- calc freq.x for each sample (already done for gate.x)
+	- alot of controls are actually integral, fix this
+
+General
+	- bound checking for parameters (controversial...)
+	- possibly switch to Maarten's alternative makefiles
+	- add detune control parameter to allow making fatter sounds
+	- add .rdf description of plugin & parameters, see plugin.co.uk for samples
+
+possible other audiodevices that are interesting to add:
+
+MSX: (available from openMSX, GPL)
+	- OPL4 (moonsound)
+	- MSX-AUDIO
+	- "tape sound"
+
+non-MSX:
+	- tiasound.c (from xmame, GPL)
+	- c6280.c (from xmame, GPL)
+	- nes_apu.c (from xmame, GPL)
+

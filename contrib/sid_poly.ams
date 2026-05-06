@@ -1,0 +1,71 @@
+Module 10 1 11 127 0 0
+FSlider 1 0 0 0 -16384 16384 1
+ISlider 1 0 43 1
+ComboBox 1 0 0 1
+Module 24 2 636 83 0 0
+Port 1 0 2 11
+FSlider 2 0 1081176 0 163840 16384000 1
+FSlider 2 1 116722 0 1638 163840 1
+FSlider 2 2 0 0 -16384 16384 1
+ComboBox 2 0 0 1
+ComboBox 2 1 0 1
+Module 7 3 637 177 0 0
+Port 0 0 3 11
+Port 1 0 3 11
+FSlider 3 0 8192 0 0 16384 1
+FSlider 3 1 8192 0 0 16384 1
+FSlider 3 2 8192 0 0 16384 1
+ComboBox 3 0 1 1
+Module 6 6 124 93 2 lemux CV to Frequency convertor
+Port 0 1 6 1
+Module 6 11 377 93 2 lemux SID chip
+Port 0 0 11 6
+Port 1 0 11 6
+Port 3 0 11 1
+Port 4 0 11 1
+FSlider 11 0 245760 0 0 245760 1
+FSlider 11 1 32428648 0 0 33538048 1
+FSlider 11 2 27172 0 0 245760 1
+FSlider 11 3 34655912 0 0 67092480 1
+FSlider 11 4 176972 0 0 245760 1
+FSlider 11 5 175722 0 0 245760 1
+FSlider 11 6 197609 0 0 245760 1
+FSlider 11 7 186978 0 0 245760 1
+FSlider 11 8 8706658 0 0 67092480 1
+FSlider 11 9 26264 0 0 245760 1
+FSlider 11 10 149457 0 0 245760 1
+FSlider 11 11 135700 0 0 245760 1
+FSlider 11 12 108184 0 0 245760 1
+FSlider 11 13 0 0 0 67092480 1
+FSlider 11 14 0 0 0 245760 1
+FSlider 11 15 0 0 0 245760 1
+FSlider 11 16 0 0 0 245760 1
+FSlider 11 17 0 0 0 245760 1
+CheckBox 11 0 0 1
+CheckBox 11 1 1 1
+CheckBox 11 2 1 1
+CheckBox 11 3 1 1
+CheckBox 11 4 1 1
+CheckBox 11 5 1 1
+CheckBox 11 6 0 1
+CheckBox 11 7 0 1
+CheckBox 11 8 0 1
+CheckBox 11 9 0 1
+CheckBox 11 10 1 1
+CheckBox 11 11 0 1
+CheckBox 11 12 0 1
+CheckBox 11 13 1 1
+CheckBox 11 14 0 1
+CheckBox 11 15 0 1
+CheckBox 11 16 0 1
+CheckBox 11 17 0 1
+CheckBox 11 18 0 1
+CheckBox 11 19 0 1
+CheckBox 11 20 1 1
+CheckBox 11 21 0 1
+CheckBox 11 22 0 1
+CheckBox 11 23 0 1
+CheckBox 11 24 0 1
+CheckBox 11 25 0 1
+CheckBox 11 26 0 1
+CheckBox 11 27 0 1

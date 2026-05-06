@@ -1,0 +1,13 @@
+$Id: INSTALL,v 1.2 2003/08/01 19:11:33 andete Exp $
+
+Very brief build instructions:
+------------------------------
+
+Make sure ladspa.h is available in /usr/include.
+
+You need GNU C++ compiler version 3 or better.
+
+type "make".
+
+A make install is not yet available.
+

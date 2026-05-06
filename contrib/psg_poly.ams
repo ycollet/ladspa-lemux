@@ -1,0 +1,49 @@
+Module 10 1 11 148 0 0
+FSlider 1 0 0 0 -16384 16384 1
+ISlider 1 0 32 1
+ComboBox 1 0 0 1
+Module 24 2 597 135 0 0
+Port 0 0 2 4
+FSlider 2 0 1638400 0 163840 16384000 1
+FSlider 2 1 51144 0 1638 163840 1
+FSlider 2 2 0 0 -16384 16384 1
+ComboBox 2 0 0 1
+ComboBox 2 1 0 1
+Module 7 3 595 224 0 0
+Port 0 0 3 4
+FSlider 3 0 8192 0 0 16384 1
+FSlider 3 1 8192 0 0 16384 1
+FSlider 3 2 8192 0 0 16384 1
+ComboBox 3 0 1 1
+Module 2 4 472 61 0 0
+Port 0 0 4 5
+Port 2 0 4 7
+FSlider 4 0 0 0 0 163840 1
+FSlider 4 1 0 0 0 163840 1
+FSlider 4 2 16384 0 0 32768 1
+FSlider 4 3 16384 0 0 32768 1
+FSlider 4 4 16384 0 0 32768 1
+Module 11 5 127 26 0 0
+Port 0 0 5 1
+FSlider 5 0 0 0 0 16384 1
+FSlider 5 1 819 0 0 16384 1
+FSlider 5 2 327 0 0 16384 1
+FSlider 5 3 1638 0 0 16384 1
+FSlider 5 4 11468 0 0 16384 1
+FSlider 5 5 819 0 0 16384 1
+FSlider 5 6 16384 0 1638 163840 1
+Module 6 6 189 174 2 lemux CV to Frequency convertor
+Port 0 1 6 1
+Module 6 7 188 255 2 lemux PSG channel
+Port 0 0 7 6
+Port 1 0 7 1
+FSlider 7 0 245760 0 0 245760 1
+FSlider 7 1 16384 0 0 16384 1
+FSlider 7 2 18613 1 -25309 156394 1
+CheckBox 7 0 1 1
+CheckBox 7 1 0 1
+CheckBox 7 2 0 1
+CheckBox 7 3 1 1
+CheckBox 7 4 1 1
+CheckBox 7 5 0 1
+CheckBox 7 6 0 1
